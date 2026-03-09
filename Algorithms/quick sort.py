@@ -18,9 +18,9 @@ def partition(data, left, right):
     #intially set i to one less than the left pointer
     i = left - 1
     #create a loop to go through each item except the pivot
-    for j in range((right - left) - 1):
+    for j in range(left, right):
         #check if data at j is less than pivot
-        if data[j] <= pivot:
+        if data[j] < pivot:
             #if it is, increment i
             i += 1
             #swap data at data[i] and data[j]
@@ -40,6 +40,11 @@ def partition(data, left, right):
         
 
 
-dataToSort = [random.randint(0,320) for i in range(32)]
-
-print(quickSort(dataToSort, 0, 31))
+while True:
+    dataToSort = [random.randint(0,320) for i in range(32)]
+    os.system("clear")
+    print("Unsorted Data:")
+    print(dataToSort)
+    print("Sorted Data")
+    print(quickSort(dataToSort, 0, 31))
+    input()

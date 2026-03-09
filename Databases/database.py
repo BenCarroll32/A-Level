@@ -58,7 +58,7 @@ cursor = conn.cursor()
 # users = [
 #     ("Freddie", "Dictionaries", "Freddo@outlook.com", "64723896377382"),
 #     ("Finton", "Walsham", "FintonW@gmail.com", "64723856787382"),
-#     ("Frank", "Ocean", "Frankicious@hotmail.com", "64723156787382")
+#     ("Frank", "Ocean", "Frankicious@hotmail.com", "64723156797382")
 # ]
 
 # bookings = [
@@ -73,7 +73,7 @@ cursor = conn.cursor()
 #     ("JO67 USA", 645)
 # ]
 
-#insert the data from the lists into the database
+# #insert the data from the lists into the database
 
 # cursor.executemany("INSERT INTO users (firstname, surname, email, phone) VALUES (?,?,?,?)", users)
 # cursor.executemany("INSERT INTO mini_buses (plate_num, capacity) VALUES (?,?)", vans)

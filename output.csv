@@ -1,0 +1,4 @@
+booking_id,user_id,bus_id,booking_date,user_id,firstname,surname,email,phone,bus_id,plate_num,capacity
+1,1,1,24-06-21,1,Freddie,Dictionaries,Freddo@outlook.com,64723896377382,1,RD32 BTW,56
+2,2,2,13-05-22,2,Finton,Walsham,FintonW@gmail.com,64723856787382,2,ID43 FSA,43
+3,3,3,24-09-25,3,Frank,Ocean,Frankicious@hotmail.com,64723156787382,3,JO67 USA,645

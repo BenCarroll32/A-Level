@@ -24,7 +24,7 @@ data = list(range(1,2025))
 while True:
     os.system("clear")
     print("what do you want to find?")
-    item = input()
+    item = int(input())
     result, location = binarySearch(data, item)
     if result == True:
         print("item found at location", location)
